@@ -1,0 +1,6 @@
+[package]
+name = "kampung_kiosk"
+type = "bin"
+authors = [""]
+
+[dependencies]
